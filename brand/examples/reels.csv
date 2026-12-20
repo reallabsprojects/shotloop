@@ -1,0 +1,6 @@
+account,platform,surface,distribution,window,cohort,post_id,role,reach,sends,avg_watch_s
+demo,Instagram,Reels,organic,24h,fa-12s,A1,baseline,1000,9,6.2
+demo,Instagram,Reels,organic,24h,fa-12s,A2,baseline,2000,22,6.6
+demo,Instagram,Reels,organic,24h,fa-12s,A3,baseline,1000,10,6.4
+demo,Instagram,Reels,organic,24h,fa-12s,B1,target,1500,18,6.1
+demo,Instagram,Reels,organic,24h,fa-12s,B2,target,1000,14,6.5

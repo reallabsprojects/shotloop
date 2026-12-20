@@ -1,0 +1,62 @@
+![Shotloop by Real Labs. A pause is a clue.](brand/social-preview.png)
+
+# Shotloop
+
+[فارسی](README.fa.md) · [Data sources](skills/design-social-content/references/research.md) · [Brand book](brand/Shotloop-Brandbook.pdf) · [Release guide](docs/RELEASE.md)
+
+**What should we film next, and how will we know if it worked?** Shotloop helps a creator answer both questions. It combines an English–Persian agent skill with local Python tools for research, video direction and post analysis.
+
+The agent can inspect accessible references, design an original shoot and check an edit. The Python tools work independently for data collection, comparison and technical video checks. Your host supplies the language model, any media generation tools and optional account connections. There is no background polling or posting.
+
+## Try a complete experiment offline
+
+Run these commands from the repository root with Python 3.9 or later. Use `python3` or `py -3` if needed. Collection and analytics use the standard library. The output folder must be new.
+
+```bash
+python skills/design-social-content/scripts/collect.py import Instagram examples/reels.csv --origin fixture --source demo --as-of 2026-10-12T12:00:00Z --out ../studio-demo
+python skills/design-social-content/scripts/learn.py measure ../studio-demo/matched.csv examples/plan.json
+```
+
+All example posts are synthetic. Three reference Reels have a median of **10 sends per 1,000 accounts reached** after 24 hours. B1 got 12 and B2 got 14. B1 also lost 0.3 seconds of average watch time against an allowed loss of 0.2. The result is `hold_guardrail`. Retest the opening before adopting it.
+
+For a Persian export with custom headers, try [the mapping example](docs/DATA.md). To run the offline suite use `python -m unittest discover -s tests -v`.
+
+## Research real posts
+
+| Source | What you can collect | Access |
+| --- | --- | --- |
+| YouTube | Topic search followed by public video statistics, or a list of IDs | `YOUTUBE_API_KEY` |
+| Instagram | Supported lifetime insights for one authorized media ID | Instagram Login, `INSTAGRAM_API_VERSION`, `INSTAGRAM_ACCESS_TOKEN` |
+| TikTok | Counts for authorized video IDs | `TIKTOK_ACCESS_TOKEN` with `video.list` |
+| GitHub | Public repository stars, forks and subscribers for context | Public metadata |
+| Native exports | Selected columns in UTF-8 CSV, TSV or flat JSON | Your own export |
+| Connected analytics | Account reports available to an authorized agent, including Metricool where connected | Host connector, separate from the CLI |
+
+```bash
+python skills/design-social-content/scripts/collect.py pull github psf/requests --out ../repo-snapshot
+python skills/design-social-content/scripts/collect.py search "motion typography" --region US --limit 8 --out ../video-research
+```
+
+The second command requires a configured key and uses API quota. [More commands and outputs](docs/DATA.md) · [Provider documentation](skills/design-social-content/references/research.md) · [Handling private data](SECURITY.md)
+
+Each observation keeps its source and capture time. Public plays, account reach and sends measure different things. Public search can suggest a reference. Watch the video and check its fit before drawing creative conclusions. A single view count cannot establish growth.
+
+## Use with an agent
+
+For a compatible host, copy the complete [design-social-content](skills/design-social-content/) directory into that host's skill directory. Keep its folder name and relative paths. Follow the host's reload instructions. For standalone data work, run the scripts directly. Local video analysis, repair and assembly need FFmpeg and ffprobe on PATH.
+
+> Use $design-social-content to compare these Reels at 24 hours. Show where each number came from, then write one new opening and a shot list. Keep the product demo unchanged.
+
+| Decision | Guide |
+| --- | --- |
+| Which approved file belongs in this cut? | [Brand memory and revisions](skills/design-social-content/references/brand.md) |
+| Is the format taking off across creators? | [Comparable observations over time](skills/design-social-content/references/growth.md) |
+| Which reference is relevant to this audience? | [Reference fit](skills/design-social-content/references/viral.md) |
+| What should the editor cut or repair? | [Direction and quality checks](skills/design-social-content/references/direction.md) |
+| What does the release teach us? | [Measurement](skills/design-social-content/references/measurement.md) |
+
+## Project identity
+
+[Identity and lettering](brand/README.md) · [Brand motion](brand/applications/Shotloop-Intro.mp4) · [Design tokens](brand/tokens.json) · [Editable guide](brand/guide/) · [Release notes](CHANGELOG.md) · [Rights](NOTICE.md)
+
+A Real Labs project. No source or artwork license has been selected for this distribution.

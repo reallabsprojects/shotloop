@@ -1,0 +1,7 @@
+{
+  "brand": "demo", "test": "proof-first-24h", "change": "open on the result",
+  "evidence": "synthetic release example", "as_of": "2026-10-12T12:00:00Z", "data": "example",
+  "match": {"account":"demo","platform":"Instagram","surface":"Reels","distribution":"organic","window":"24h","cohort":"fa-12s"},
+  "primary": "sends_per_1k_reach", "primary_direction": "higher", "min_gain": 2,
+  "guard": "avg_watch_s", "guard_direction": "higher", "max_loss": 0.2, "min_exposure": {"reach": 500}
+}

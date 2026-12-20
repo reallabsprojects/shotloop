@@ -1,0 +1,9 @@
+interface:
+  display_name: "Shotloop"
+  short_description: "Research post metrics, direct videos and review outcomes"
+  default_prompt: "Use $design-social-content to trace my post data to its source and plan one video experiment."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+  brand_color: "#1049EB"
+policy:
+  allow_implicit_invocation: true
