@@ -1,4 +1,4 @@
-> **Current code and license revision: v3.0.2** · [Release history](https://github.com/reallabsprojects/shotloop/releases) · [Website](https://shotloop-studio.paddedglint128.chatgpt.site) · [Previous v3.0.1 package](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
+> **Current code and license revision: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [Release history](https://github.com/reallabsprojects/shotloop/releases) · [Website](https://shotloop-studio.paddedglint128.chatgpt.site) · [Previous v3.0.1 package](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
 
 ![Shotloop by Real Labs. A pause is a clue.](brand/social-preview.png)
 

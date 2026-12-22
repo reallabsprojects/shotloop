@@ -67,6 +67,42 @@ class Provenance(unittest.TestCase):
             with self.assertRaises(ValueError):
                 sources.pull("github", ["demo/item"])
 
+    def test_truncated_csv_rejected_but_explicit_empty_is_valid(self):
+        raw = self.root / "example.csv"
+        raw.write_text("post_id,views,likes\np1,40\n", encoding="utf-8")
+        out = self.root / "malformed"
+        common = ("collect", "import", "Demo", raw, "--origin", "fixture", "--as-of", STAMP, "--source", "demo")
+        self.assertIn("Wrong number of CSV columns", cli(*common, "--out", out, ok=False))
+        self.assertFalse(out.exists())
+        raw.write_text("post_id,views,likes\np1,40,\n", encoding="utf-8")
+        cli(*common, "--out", out)
+        record = json.loads((out/"evidence.json").read_text(encoding="utf-8"))
+        self.assertEqual(record["observations"][0]["metrics"], {"views":40})
+
+    def test_duplicate_json_keys_rejected(self):
+        raw = self.root / "ambiguous.json"
+        raw.write_text('[{"post_id":"p1","views":20,"views":40}]', encoding="utf-8")
+        out = self.root / "malformed"
+        args = ("collect", "import", "Demo", raw, "--origin", "fixture", "--as-of", STAMP, "--source", "demo", "--out", out)
+        self.assertIn("Duplicate JSON object key", cli(*args, ok=False))
+        self.assertFalse(out.exists())
+        with self.assertRaisesRegex(ValueError, "Duplicate JSON object key"):
+            sources.strict_json('{"items":[{"id":"a","id":"b"}]}')
+
+    def test_hash_and_parse_share_original_bytes(self):
+        from hashlib import sha256
+        original = b'[{"post_id":"p1","views":40}]'
+        raw = self.root / "changing.json"
+        raw.write_bytes(original)
+        params = SimpleNamespace(provider="Demo", mode="import", file=raw,
+            source="fixture", as_of=STAMP, origin="fixture", map=None)
+        with patch.object(Path, "read_bytes", return_value=original) as reads:
+            with patch.object(Path, "read_text", side_effect=AssertionError("unexpected second input read")):
+                doc = collect.build(params)
+        self.assertEqual(reads.call_count, 1)
+        self.assertEqual(doc["source"]["details"]["input_sha256"], sha256(original).hexdigest())
+        self.assertEqual(doc["observations"][0]["metrics"]["views"], 40)
+
     def test_flat_json_and_arabic_digits(self):
         raw = self.root/"example.json"
         raw.write_text(json.dumps([{"post_id":"p1","views":"١٬٢٣٤","avg_watch_s":"۷٫۲"}]), encoding="utf-8")

@@ -49,7 +49,7 @@ python skills/design-social-content/scripts/collect.py replay github ../private/
 
 ## Input contract
 
-- Input is a UTF-8 table with a comma, semicolon or tab separator, or a JSON array with one flat object per post. Provide `post_id` and at least one usable metric per row. Preserve IDs as strings. Supply a map for non-standard or extra columns. An accepted import validates format, not authenticity.
+- Input is a UTF-8 table with a comma, semicolon or tab separator, or a JSON array with one flat object per post. Provide `post_id` and at least one usable metric per row. CSV rows must include a field for every header (use an explicit empty field for a missing metric); duplicate JSON keys are rejected. Preserve IDs as strings. Supply a map for non-standard or extra columns. An accepted import validates format, not authenticity.
 - Choose `export` for a native file, `connector` for an authorized report, `public_index` for observations from search results and `fixture` for a demo. Keep the date of the underlying data separate from retrieval time if uncertain. No indexed count should appear as a fresh API read.
 - To compare groups, supply `account`, `surface`, `distribution`, `window`, `cohort` and `role` (`baseline` or `target`). The platform can come from the command. Keep the account, placement, window, cohort and promotion status consistent. Do not mix lifetime counters with 24-hour observations.
 - Do not map shares to sends or impressions to reach. Use `avg_watch_s` for seconds, `ctr_pct` for percent units and exact counts for `views`, `sends`, `shares` and `reach`. [The comparison module](../skills/design-social-content/scripts/compare.py) lists more supported fields and derived rates.

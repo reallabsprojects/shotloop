@@ -66,6 +66,20 @@ def norm_filter(opts):
     return f"loudnorm=I={target}:LRA=11:TP=-1.5"
 
 
+def packet_span(src, index):
+    """Estimate stream timing when container metadata omits per-track duration."""
+    raw = run(["ffprobe", "-v", "error", *src, "-select_streams", str(index),
+               "-show_packets", "-show_entries", "packet=pts_time,duration_time",
+               "-of", "json"]).stdout
+    packets = json.loads(raw).get("packets", [])
+    timed = [(finite(p.get("pts_time")), finite(p.get("duration_time"))) for p in packets]
+    if not timed or any(t is None or d is None or d <= 0 for t, d in timed):
+        return None, None
+    start = min(t for t, _ in timed)
+    end = max(t + d for t, d in timed)
+    return start, round(end - start, 6)
+
+
 def inspect(path, opts):
     src = INPUT + ["-i", str(path.resolve(strict=True))]
     probe = json.loads(run(["ffprobe", "-v", "error", *src, "-show_streams", "-show_format", "-of", "json"]).stdout)
@@ -75,7 +89,15 @@ def inspect(path, opts):
     check(vids, "No moving video stream")
     v = vids[0]
     a = aud[0] if aud else {}
-    dur = finite(v.get("duration")) or finite(probe["format"].get("duration"))
+    dur = finite(v.get("duration"))
+    vstart = finite(v.get("start_time"))
+    if dur is None or dur <= 0:
+        start, dur = packet_span(src, v["index"])
+        if vstart is None:
+            vstart = start
+    video_duration_verified = dur is not None and dur > 0
+    if not video_duration_verified:
+        dur = finite(probe["format"].get("duration"))
     check(dur and dur > 0, "Unknown duration")
     rate = next((r for r in [v.get("avg_frame_rate"), v.get("r_frame_rate")] if r and r not in {"0/0","0/1"}), None)
     check(rate and Fraction(rate) > 0, "Unknown frame rate")
@@ -109,7 +131,12 @@ def inspect(path, opts):
     values = {k: finite(x) for k, x in json.loads(meter[-1]).items()} if meter else {}
     lufs, peak = values.get("input_i"), values.get("input_tp")
     adur = finite(a.get("duration"))
-    av = [finite(t.get("start_time")) for t in (a, v)]
+    astart = finite(a.get("start_time"))
+    if aud and (adur is None or adur <= 0):
+        start, adur = packet_span(src, a["index"])
+        if astart is None:
+            astart = start
+    av = [astart, vstart]
     gap = round(av[0] - av[1], 4) if None not in av else None
     ranges = {name: spans(log, name, dur) for name in ("black", "freeze", "silence")}
     repair, source, flags = [], [], []
@@ -138,6 +165,8 @@ def inspect(path, opts):
         repair.append("delivery_format")
     if opts.fps and (abs(fps-float(opts.fps)) > .001 or irregular or not vfr):
         source.append("fps_or_cadence")
+    if not video_duration_verified:
+        source.append("video_duration_unverified")
     if opts.duration and abs(dur - opts.duration) > .51/fps:
         source.append("runtime")
     if opts.duration and opts.fps and count != round(opts.duration * float(opts.fps)):
@@ -149,7 +178,9 @@ def inspect(path, opts):
     if (opts.sound == "required" or opts.lufs is not None) and not aud:
         source.append("missing_audio")
     if aud:
-        if adur and abs(adur-dur) > max(.08, 2/fps):
+        if adur is None or adur <= 0:
+            source.append("audio_duration_unverified")
+        elif abs(adur-dur) > max(.08, 2/fps):
             source.append("audio_length")
         if gap is not None and abs(gap) > max(.05, 1/fps):
             source.append("audio_start_offset")

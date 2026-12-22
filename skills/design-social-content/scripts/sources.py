@@ -25,6 +25,21 @@ def need(ok, message):
         raise ValueError(message)
 
 
+def strict_json(raw, **kwargs):
+    """Reject ambiguous JSON object keys and non-standard numeric constants."""
+    def object_pairs(pairs):
+        result = {}
+        for key, value in pairs:
+            need(key not in result, "Duplicate JSON object key")
+            result[key] = value
+        return result
+
+    def constant(_):
+        raise ValueError("Non-finite JSON number")
+
+    return json.loads(raw, object_pairs_hook=object_pairs, parse_constant=constant, **kwargs)
+
+
 def env(key):
     value = os.getenv(key, "").strip()
     need(value and value.isascii() and all(32 < ord(c) < 127 for c in value), f"Set {key} in the local environment")
@@ -47,7 +62,7 @@ def request(url, params, headers, body=None):
             with build_opener(NoRedirect()).open(req, timeout=20) as fp:
                 raw = fp.read(LIMIT+1)
             need(len(raw) <= LIMIT, "API response too large")
-            data = json.loads(raw)
+            data = strict_json(raw)
             need(isinstance(data, dict), "Unexpected API response")
             return data
         except HTTPError as exc:

@@ -1,5 +1,12 @@
 # Changes
 
+## 3.0.3-rc.1 — prerelease (2026-12-22)
+
+- Reject malformed CSV rows and ambiguous JSON keys; explicit blank CSV metrics still work.
+- Hash and parse the same captured bytes for import and replay provenance.
+- Verify audio and video timing from packet timestamps when stream-duration metadata is absent; do not silently pass unknown duration or mismatched tracks.
+- Add offline synthetic evidence and FFmpeg regression tests.
+
 ## 3.0.2 — 2026-12-22
 
 - Licensed original source code and software documentation under MIT; explicitly excluded brand and third-party material.

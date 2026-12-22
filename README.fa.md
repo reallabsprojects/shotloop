@@ -1,4 +1,4 @@
-> **نسخهٔ فعلی کد و مجوز: v3.0.2** · [تاریخچهٔ انتشار](https://github.com/reallabsprojects/shotloop/releases) · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [بستهٔ قبلی v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
+> **نسخهٔ فعلی کد و مجوز: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [تاریخچهٔ انتشار](https://github.com/reallabsprojects/shotloop/releases) · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [بستهٔ قبلی v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
 
 ![شات‌لوپ، هر مکث، یک سرنخ](brand/social-preview.png)
 

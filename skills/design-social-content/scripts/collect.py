@@ -12,7 +12,7 @@ import re
 import sys
 import tempfile
 import compare
-from sources import FIELDS, discover, extract, need, pull
+from sources import FIELDS, discover, extract, need, pull, strict_json
 
 EXTRA = {"comments", "stars", "forks", "subscribers"}
 METRICS = compare.RAW | EXTRA
@@ -47,10 +47,11 @@ def metric(key, raw):
         return int(v) if v == int(v) else str(v)
 
 
-def rows(path, mapping=None):
-    text = path.read_text(encoding="utf-8-sig")
+def rows(path, mapping=None, text=None):
+    if text is None:
+        text = path.read_text(encoding="utf-8-sig")
     if path.suffix.lower() == ".json":
-        objects = json.loads(text, parse_float=Decimal)
+        objects = strict_json(text, parse_float=Decimal)
         need(isinstance(objects,list), "Use a JSON array, or replay a supported API response")
     else:
         first = text.splitlines()[0] if text else ""
@@ -58,6 +59,7 @@ def rows(path, mapping=None):
         keys = reader.fieldnames or []
         need(keys and len(set(keys)) == len(keys) and all(keys), "Invalid or duplicate header")
         objects = list(reader)
+        need(all(None not in row.values() for row in objects), "Wrong number of CSV columns; leave an explicit empty field for missing data")
     need(objects and all(isinstance(r, dict) and None not in r for r in objects), "Empty or malformed export")
     names = mapping if mapping is not None else {k:k for k in objects[0]}
     need(isinstance(names,dict) and set(names) <= METRICS | LABELS and "post_id" in names and
@@ -75,16 +77,18 @@ def build(a):
     context = {}
     if a.mode in ("import","replay"):
         stamp = utc(a.as_of)
-        context["input_sha256"] = hashlib.sha256(a.file.read_bytes()).hexdigest()
+        source_bytes = a.file.read_bytes()
+        context["input_sha256"] = hashlib.sha256(source_bytes).hexdigest()
+        text = source_bytes.decode("utf-8-sig")
         context["source_label"] = label(a.source)
         if a.mode == "replay":
-            data = list(extract(a.provider, json.loads(a.file.read_text(encoding="utf-8-sig")), a.media_id))
+            data = list(extract(a.provider, strict_json(text, parse_float=Decimal), a.media_id))
             origin = "captured_response"
         else:
-            mapping = json.loads(a.map.read_text(encoding="utf-8-sig")) if a.map else None
+            mapping = strict_json(a.map.read_text(encoding="utf-8-sig")) if a.map else None
             if mapping:
                 context["columns"] = {k:label(v) for k,v in mapping.items()}
-            data = list(rows(a.file,mapping))
+            data = list(rows(a.file,mapping,text))
             origin = a.origin
     else:
         if a.mode == "search":
