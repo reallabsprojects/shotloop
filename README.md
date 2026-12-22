@@ -1,3 +1,5 @@
+> **Latest public prerelease / آخرین پیش‌انتشار: [v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)** · [Website / وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [Skill ZIP](https://github.com/reallabsprojects/shotloop/releases/download/v3.0.1/Shotloop-3.0.1-Skill.zip)
+
 ![Shotloop by Real Labs. A pause is a clue.](brand/social-preview.png)
 
 # Shotloop
