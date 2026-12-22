@@ -2,7 +2,7 @@
 
 ![شات‌لوپ، هر مکث، یک سرنخ](brand/social-preview.png)
 
-[English](README.md) · [برندبوک](brand/Shotloop-Brandbook.pdf) · [منابع آمار](skills/design-social-content/references/research.md) · [راهنمای انتشار](docs/RELEASE.md)
+[English](README.md) · [برندبوک](brand/Shotloop-Brandbook.pdf) · [منابع آمار](skills/design-social-content/references/research.md) · [راهنمای انتشار](docs/RELEASE.md) · [راهنمای مشارکت](CONTRIBUTING.md)
 
 <div dir="rtl">
 

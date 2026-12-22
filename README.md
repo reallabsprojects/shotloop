@@ -4,7 +4,7 @@
 
 # Shotloop
 
-[فارسی](README.fa.md) · [Data sources](skills/design-social-content/references/research.md) · [Brand book](brand/Shotloop-Brandbook.pdf) · [Release guide](docs/RELEASE.md)
+[فارسی](README.fa.md) · [Data sources](skills/design-social-content/references/research.md) · [Brand book](brand/Shotloop-Brandbook.pdf) · [Release guide](docs/RELEASE.md) · [Contributing](CONTRIBUTING.md)
 
 **What should we film next, and how will we know if it worked?** Shotloop helps a creator answer both questions. It combines an English–Persian agent skill with local Python tools for research, video direction and post analysis.
 
