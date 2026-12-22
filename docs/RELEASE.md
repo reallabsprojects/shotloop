@@ -71,4 +71,4 @@ Do not delete or merge these manifests: their targets and version scopes differ.
 
 ## GitHub Pages deployment
 
-The bilingual static site is under `docs/` with relative assets and `.nojekyll`. To enable GitHub Pages, choose **Deploy from a branch → main → /docs**. Check both FA and EN routes and the release links after build. The existing external website remains independent until Pages deployment is confirmed.
+The bilingual static site is under `docs/` with relative assets and `.nojekyll`. To enable GitHub Pages, choose **Deploy from a branch → main → /docs**. Check both FA and EN routes and the release links after build. The current official site is [GitHub Pages](https://reallabsprojects.github.io/shotloop/). The [earlier hosted showcase](https://shotloop-studio.paddedglint128.chatgpt.site) is a historical external site; the GitHub Pages site is the canonical current link.
