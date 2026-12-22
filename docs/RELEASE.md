@@ -60,3 +60,15 @@ Shotloop 3.0.1 pairs a bilingual design system with research and production tool
 ## متن فارسی معرفی
 
 شات‌لوپ به تیم تولید ویدیو کمک می‌کند از روی آمار قابل پیگیری، شروع ویدیوی بعدی را انتخاب کند. یک موضوع را در یوتیوب جست‌وجو کن یا گزارش حساب خودت را وارد کن. پست‌های هم‌شرایط را کنار هم ببین و یک تغییر مشخص را برای ویدیوی بعدی بسنج. نسخهٔ ۳ با مثال فارسی و راهنمای تصویری دوزبانه ارائه می‌شود.
+
+## Checksum files serve different purposes
+
+- [Root SHA256SUMS](../SHA256SUMS): manifest for the current checked-out source tree; excludes itself. Check it from the repository root with `sha256sum -c SHA256SUMS`.
+- [Historical v3.0.1 package SHA256SUMS](../Shotloop-3.0.1-SHA256SUMS.txt): checks the original public skill ZIP from that tag; intentionally preserved, not a second current-tree manifest.
+- [v3.0.3-rc.1 download manifest](https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-SHA256SUMS.txt): verifies the exact separately published source and skill ZIPs, not an arbitrary checkout.
+
+Do not delete or merge these manifests: their targets and version scopes differ. The tagged prerelease source and archive manifest remain immutable.
+
+## GitHub Pages deployment
+
+The bilingual static site is under `docs/` with relative assets and `.nojekyll`. To enable GitHub Pages, choose **Deploy from a branch → main → /docs**. Check both FA and EN routes and the release links after build. The existing external website remains independent until Pages deployment is confirmed.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+<title id="title">ShotLoop synthetic report - one edit, two openings</title>
+<desc id="desc">Synthetic 24-hour fixture. Three controls median 10 sends per 1000 reached and 6.4 seconds watch time. B1: 12 sends and 6.1 seconds, violates guardrail. B2: 14 sends and 6.5 seconds, passes guardrail. Overall verdict hold guardrail.</desc>
+<rect width="1000" height="580" rx="26" fill="#12161b"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="40" y="40" fill="#99D4CD" font-size="15" font-weight="650" text-anchor="start">SHOTLOOP  /  SYNTHETIC DATA ONLY</text>
+<text x="40" y="86" fill="#F5F5EF" font-size="32" font-weight="700" text-anchor="start">One edit. Two openings.</text>
+<text x="40" y="118" fill="#BAC4C7" font-size="18" font-weight="400" text-anchor="start">24-hour matched fixture  /  3 controls  /  2 targets</text>
+<rect x="40" y="147" width="450" height="270" rx="18" fill="#20272e"/>
+<rect x="510" y="147" width="450" height="270" rx="18" fill="#20272e"/>
+<text x="64" y="183" fill="#BAC4C7" font-size="17" font-weight="700" text-anchor="start">SENDS / 1,000 REACHED</text>
+<text x="534" y="183" fill="#BAC4C7" font-size="17" font-weight="700" text-anchor="start">AVERAGE WATCH TIME (SECONDS)</text>
+<text x="64" y="230" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">Control median</text>
+<rect x="190" y="217" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="190" y="217" width="150.0" height="20" rx="7" fill="#A8B4BA"/>
+<text x="465" y="233" fill="#A8B4BA" font-size="20" font-weight="700" text-anchor="end">10</text>
+<text x="534" y="230" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">Control median</text>
+<rect x="660" y="217" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="660" y="217" width="219.43" height="20" rx="7" fill="#A8B4BA"/>
+<text x="935" y="233" fill="#A8B4BA" font-size="20" font-weight="700" text-anchor="end">6.4</text>
+<text x="64" y="290" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">B1</text>
+<rect x="190" y="277" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="190" y="277" width="180.0" height="20" rx="7" fill="#E5A857"/>
+<text x="465" y="293" fill="#E5A857" font-size="20" font-weight="700" text-anchor="end">12</text>
+<text x="534" y="290" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">B1</text>
+<rect x="660" y="277" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="660" y="277" width="209.14" height="20" rx="7" fill="#E5A857"/>
+<text x="935" y="293" fill="#E5A857" font-size="20" font-weight="700" text-anchor="end">6.1</text>
+<text x="64" y="350" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">B2</text>
+<rect x="190" y="337" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="190" y="337" width="210.0" height="20" rx="7" fill="#6EDDBE"/>
+<text x="465" y="353" fill="#6EDDBE" font-size="20" font-weight="700" text-anchor="end">14</text>
+<text x="534" y="350" fill="#F5F5EF" font-size="16" font-weight="400" text-anchor="start">B2</text>
+<rect x="660" y="337" width="240" height="20" rx="7" fill="#343F45"/>
+<rect x="660" y="337" width="222.86" height="20" rx="7" fill="#6EDDBE"/>
+<text x="935" y="353" fill="#6EDDBE" font-size="20" font-weight="700" text-anchor="end">6.5</text>
+<path d="M 872.57 207 V 367" stroke="#E8EDF0" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="534" y="398" fill="#E5A857" font-size="15" font-weight="600" text-anchor="start">Minimum allowed watch: 6.2 s</text>
+<text x="64" y="398" fill="#99D4CD" font-size="15" font-weight="600" text-anchor="start">Gain target: +2</text>
+<rect x="40" y="438" width="920" height="102" rx="18" fill="#353126"/>
+<text x="64" y="469" fill="#F4CB90" font-size="21" font-weight="700" text-anchor="start">HOLD GUARDRAIL</text>
+<text x="64" y="498" fill="#F5F5EF" font-size="18" font-weight="400" text-anchor="start">B1 loses 0.3 s (limit: 0.2 s); B2 passes, but one pass is not enough.</text>
+<text x="64" y="523" fill="#D6C6AC" font-size="16" font-weight="400" text-anchor="start">Retest before adopting. No real account performance is shown.</text>
+</g></svg>

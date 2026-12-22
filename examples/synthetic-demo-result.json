@@ -1,0 +1,51 @@
+{
+  "data": "example",
+  "test": "proof-first-24h",
+  "other_groups_omitted": 0,
+  "policy": {
+    "change": "open on the result",
+    "match": {
+      "account": "demo",
+      "platform": "Instagram",
+      "surface": "Reels",
+      "distribution": "organic",
+      "window": "24h",
+      "cohort": "fa-12s"
+    },
+    "primary": "sends_per_1k_reach",
+    "guard": "avg_watch_s",
+    "primary_direction": "higher",
+    "guard_direction": "higher",
+    "min_gain": 2,
+    "max_loss": 0.2,
+    "min_exposure": {
+      "reach": 500
+    }
+  },
+  "evidence": "synthetic release example",
+  "as_of": "2026-10-12T12:00:00Z",
+  "baseline": {
+    "sends_per_1k_reach": 10.0,
+    "avg_watch_s": 6.4
+  },
+  "controls": 3,
+  "evaluated": 2,
+  "excluded_ids": [],
+  "outcomes": [
+    {
+      "post": "B1",
+      "primary_gain": 2.0,
+      "guardrail_loss": 0.3,
+      "benefit": true,
+      "harm": true
+    },
+    {
+      "post": "B2",
+      "primary_gain": 4.0,
+      "guardrail_loss": -0.1,
+      "benefit": true,
+      "harm": false
+    }
+  ],
+  "verdict": "hold_guardrail"
+}

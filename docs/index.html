@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shotloop | شات‌لوپ</title><meta name="description" content="شات‌لوپ، اسکیل دوزبانهٔ Real Labs برای تحلیل، سناریو و شات‌لیست ویدیو.">
+<meta name="theme-color" content="#0c0d10"><link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header class="wrap bar">
+<a class="brand" href="#" aria-label="Shotloop"><img id="wordmark" src="assets/word-fa.svg" alt="شات‌لوپ"></a>
+<nav aria-label="Shotloop"><a href="#demo" data-i="navDemo">آزمایش</a><a href="#install" data-i="navInstall">نصب</a></nav>
+<button type="button" class="language" id="lang" aria-label="Switch to English">EN</button>
+</header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<p class="cap" data-i="eyebrow">ابزار تولید ویدیو از Real Labs</p>
+<h1 data-i="hero">کات بعدی رو با حدس انتخاب نکن.</h1>
+<p class="lead" data-i="lead">شات‌لوپ بهت کمک می‌کنه از آمار و رفرنس به یک تصمیم مشخص برای فیلم‌برداری برسی، بعد نتیجه رو با همون معیار بسنجی.</p>
+<div class="links"><a class="cta" href="#demo" data-i="try">آزمایش رو شروع کن</a><a class="secondary" href="https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1" data-i="release">نسخهٔ ۳٫۰٫۳ RC1</a></div>
+</div>
+<figure class="frame"><img src="assets/studio.webp" alt="موکاپ هویت شات‌لوپ" id="studio" width="1400" height="788" fetchpriority="high"><figcaption data-i="fig">هویت شات‌لوپ · موکاپ استودیو</figcaption></figure>
+</section>
+<section class="lab" id="demo">
+<div class="wrap">
+<p class="cap darkcap" data-i="labelDemo">نمونهٔ آفلاین · دادهٔ ساختگیِ بستهٔ رسمی</p>
+<h2 data-i="demoTitle">یک تدوین، دو شروع</h2>
+<p class="sectionLead" data-i="demoIntro">فقط دو ثانیهٔ اول رو عوض کن. موسیقی، تدوین بعد از ثانیهٔ دوم و نقطهٔ رسیدن به نتیجه ثابت می‌مونن.</p>
+<div class="switch" role="group" id="choices" aria-label="شروع ویدیو">
+<button type="button" data-mode="b1" aria-pressed="true" data-i="b1">شروع با سؤال</button>
+<button type="button" data-mode="b2" aria-pressed="false" data-i="b2">شروع با نتیجه</button>
+</div>
+<div class="board">
+<section class="score" aria-labelledby="score-title">
+<p class="cap" id="score-title" data-i="measure">مقایسه بعد از ۲۴ ساعت</p>
+<div class="metric"><span data-i="sends">ارسال به‌ازای هزار مخاطب</span><strong id="sendVal">۱۲</strong><small id="sendBase">پایه: ۱۰</small></div>
+<div class="metric"><span data-i="watch">میانگین زمان تماشا</span><strong id="watchVal">۶٫۱ ثانیه</strong><small id="watchBase">پایه: ۶٫۴ ثانیه</small></div>
+<div id="verdict" class="verdict" role="status">هنوز منتشرش نکن: افت تماشا از حد مجاز بیشتره.</div>
+</section>
+<section class="shots" aria-labelledby="shot-title">
+<h3 id="shot-title" data-i="shotTitle">شات‌لیست پیشنهادی</h3>
+<ol>
+<li><time dir="ltr">00:00–00:02</time><div><strong id="hookTitle">با سؤال شروع کن</strong><p id="hookLine">«چرا این آیکن تو اندازهٔ ۲۴ پیکسل گم می‌شه؟»</p></div></li>
+<li><time dir="ltr">00:02–00:08</time><div><strong data-i="proof">تفاوت رو نشان بده</strong><p data-i="proofLine">دو آیکن را در اندازهٔ واقعی، کنار هم و روی یک پس‌زمینه بگذار.</p></div></li>
+<li><time dir="ltr">00:08–00:12</time><div><strong data-i="rule">یک قاعده بگو</strong><p data-i="ruleLine">قبل از افزودن جزئیات، خوانایی فرم اصلی را در ۲۴ پیکسل امتحان کن.</p></div></li>
+</ol>
+</section>
+</div>
+<p><a class="secondary" href="assets/shotloop-demo-report.svg" data-i="report">گزارش تصویری نمونه (دادهٔ ساختگی)</a></p>
+<p class="fine" data-i="method">خط قرمز این مثال افت بیشتر از ۰٫۲ ثانیه است. این اعداد عملکرد واقعی پیج نیستند؛ متن و شات‌لیست، نمونهٔ کاربرد همان روش‌اند.</p>
+</div>
+</section>
+<section class="wrap install" id="install">
+<div><p class="cap" data-i="installEyebrow">پیش‌انتشار ۳٫۰٫۳ RC1</p><h2 data-i="installTitle">با نمونهٔ آفلاین شروع کن.</h2><p data-i="installCopy">فایل ZIP رو باز کن و کل پوشهٔ design-social-content رو به پوشهٔ اسکیل‌های ابزار سازگارت منتقل کن. فایل‌های LICENSE و NOTICE.md را نگه دار. برای نمونهٔ آفلاین نیازی به اتصال حساب نیست.</p></div>
+<p class="fine" data-i="rights">مجوز MIT فقط شامل کد و مستندات اصیل نرم‌افزار است. لوگو، آیکن، هویت بصری، آثار گرافیکی، فونت‌ها، محتوای شخص ثالث و داده‌های مستقل نمونه از این مجوز خارج‌اند.</p>
+<div class="links"><a class="cta" href="https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-Skill.zip" data-i="get">دانلود اسکیل ZIP</a><a class="secondary" href="https://github.com/reallabsprojects/shotloop/blob/v3.0.3-rc.1/README.fa.md" id="guide" data-i="guide">راهنما و مثال‌ها</a><a class="secondary" href="https://github.com/reallabsprojects/shotloop/blob/v3.0.3-rc.1/brand/Shotloop-Brandbook.pdf" data-i="brandbook">برندبوک</a><a class="secondary" href="https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-SHA256SUMS.txt" data-i="checksum">فایل هش SHA-256</a><a class="secondary" href="https://github.com/reallabsprojects/shotloop/blob/v3.0.3-rc.1/LICENSE" data-i="license">مجوز و محدودهٔ حقوق</a></div>
+</section>
+</main>
+<footer class="wrap foot"><span data-i="credit">ساختهٔ امیر میرباقری · Real Labs</span><a href="https://github.com/reallabsprojects/shotloop">GitHub</a></footer>
+</body></html>

@@ -1,4 +1,4 @@
-> **Current code and license revision: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [Release history](https://github.com/reallabsprojects/shotloop/releases) · [Website](https://shotloop-studio.paddedglint128.chatgpt.site) · [Previous v3.0.1 package](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
+> **Current code and license revision: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [Release history](https://github.com/reallabsprojects/shotloop/releases) · [Website](https://shotloop-studio.paddedglint128.chatgpt.site) · [Previous v3.0.1 package](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1) · [Skill ZIP](https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-Skill.zip) · [Release checksums](https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-SHA256SUMS.txt)
 
 ![Shotloop by Real Labs. A pause is a clue.](brand/social-preview.png)
 
@@ -20,6 +20,10 @@ python skills/design-social-content/scripts/learn.py measure ../studio-demo/matc
 ```
 
 All example posts are synthetic. Three reference Reels have a median of **10 sends per 1,000 accounts reached** after 24 hours. B1 got 12 and B2 got 14. B1 also lost 0.3 seconds of average watch time against an allowed loss of 0.2. The result is `hold_guardrail`. Retest the opening before adopting it.
+
+![Synthetic fixture visual report](docs/assets/shotloop-demo-report.svg)
+
+[Visual report, reproducible CLI walkthrough and actual output](examples/DEMO.md).
 
 For a Persian export with custom headers, try [the mapping example](docs/DATA.md). To run the offline suite use `python -m unittest discover -s tests -v`.
 

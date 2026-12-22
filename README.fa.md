@@ -1,4 +1,4 @@
-> **نسخهٔ فعلی کد و مجوز: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [تاریخچهٔ انتشار](https://github.com/reallabsprojects/shotloop/releases) · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [بستهٔ قبلی v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
+> **نسخهٔ فعلی کد و مجوز: [v3.0.3-rc.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1)** · [تاریخچهٔ انتشار](https://github.com/reallabsprojects/shotloop/releases) · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [بستهٔ قبلی v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1) · [دانلود اسکیل](https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-Skill.zip) · [هش فایل‌های انتشار](https://raw.githubusercontent.com/reallabsprojects/shotloop/246072266937d3578b2d1d15f903b675d4f8b6bb/release-assets/ShotLoop-3.0.3-rc.1-SHA256SUMS.txt)
 
 ![شات‌لوپ، هر مکث، یک سرنخ](brand/social-preview.png)
 
@@ -24,6 +24,10 @@ python skills/design-social-content/scripts/learn.py measure ../studio-demo/matc
 <div dir="rtl">
 
 آمار این مثال **آموزشی** است. میانهٔ سه ریلز مرجع در ۲۴ ساعت اول، ۱۰ ارسال به‌ازای هر هزار حسابی است که ریلز به آن‌ها رسیده. دو نسخهٔ تازه به ۱۲ و ۱۴ ارسال رسیده‌اند. با این حال، میانگین زمان تماشای نسخهٔ اول ۰٫۳ ثانیه افت کرده و حد مجاز آزمایش ۰٫۲ ثانیه بوده است. خروجی `hold_guardrail` یعنی قبل از تکرار این شروع در همهٔ ویدیوها، دوباره آن را امتحان کن.
+
+![گزارش تصویری دادهٔ ساختگی](docs/assets/shotloop-demo-report.svg)
+
+[گزارش و راهنمای اجرای نمونه همراه با خروجی واقعی اسکیل](examples/DEMO.md)
 
 ## آمار واقعی را از کجا بگیریم؟
 
