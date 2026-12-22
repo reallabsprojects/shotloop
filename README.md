@@ -66,3 +66,5 @@ For a compatible host, copy the complete [design-social-content](skills/design-s
 [Identity and lettering](brand/README.md) · [Brand motion](brand/applications/Shotloop-Intro.mp4) · [Design tokens](brand/tokens.json) · [Editable guide](brand/guide/) · [Release notes](CHANGELOG.md) · [Rights](NOTICE.md)
 
 A Real Labs project by Amir Mirbagheri. Starting with v3.0.2, original software code and documentation are available under the [MIT License](LICENSE). Logos, visual identity, artwork, media, fonts, third-party materials and standalone example data are excluded; see [Rights and credits](NOTICE.md). Earlier release packages retain their original terms.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
