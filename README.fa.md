@@ -1,4 +1,4 @@
-> **آخرین پیش‌انتشار: [نسخهٔ v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)** · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [دریافت بستهٔ اسکیل](https://github.com/reallabsprojects/shotloop/releases/download/v3.0.1/Shotloop-3.0.1-Skill.zip)
+> **نسخهٔ فعلی کد و مجوز: v3.0.2** · [تاریخچهٔ انتشار](https://github.com/reallabsprojects/shotloop/releases) · [وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [بستهٔ قبلی v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
 
 ![شات‌لوپ، هر مکث، یک سرنخ](brand/social-preview.png)
 
@@ -51,5 +51,9 @@ python skills/design-social-content/scripts/learn.py measure ../studio-demo/matc
 این نسخه چیزی منتشر نمی‌کند و در پس‌زمینه حساب را زیر نظر نمی‌گیرد. اطلاعات خصوصی را بیرون از مخزن نگه دار. مجوز بازنشر کد و هویت بصری هنوز تعیین نشده است.
 
 [نشان و دارایی‌های بصری](brand/README.md) · [موشن‌لوگو](brand/applications/Shotloop-Intro.mp4) · [رنگ و تایپوگرافی](brand/tokens.json) · [حقوق استفاده](NOTICE.md)
+
+## مجوز و حقوق اثر
+
+از نسخهٔ ۳٫۰٫۲، کد و مستندات نرم‌افزاری اصیل شات‌لوپ با [مجوز MIT](LICENSE) منتشر می‌شوند. لوگو، آیکن، هویت بصری، آثار گرافیکی، رسانه، فونت‌ها، محتوای شخص ثالث و داده‌های مستقل نمونه از این مجوز خارج‌اند. [محدودهٔ حقوق و اعتبارها](NOTICE.md) را بخوانید. بسته‌ها و تگ‌های قبلی بدون تغییر و با شرایط قبلی باقی می‌مانند.
 
 </div>

@@ -2,7 +2,9 @@
 
 Shotloop · Real Labs · 2026
 
-No project license is included in this release. The maintainer has not selected a license for the code, documentation or brand assets. This notice grants no additional rights.
+Beginning with v3.0.2, the original ShotLoop software code and software documentation are offered under the [MIT License](LICENSE), subject to the scope stated there. The MIT grant does not cover the brand kit, logos, icons, trademarks, artwork, visual identity, media, fonts, third-party material or standalone example data. These retain their existing rights and terms; no trademark permission is granted.
+
+The v3.0.1 tag and previously distributed archives remain unchanged and retain their original notice. This change does not revise those historical packages or imply rights over third-party materials.
 
 The Shotloop symbol and its Persian and Latin lettering are supplied as vector outlines. The initial concept and notebook mockup were created with generative AI. The printed notebook is a visualization. The guide uses Space Grotesk, DM Mono, Noto Sans Arabic and Noto Kufi Arabic. The editable SVG pages rely on local fonts and fallbacks. Third-party fonts and platform names remain subject to their own terms.
 

@@ -1,4 +1,4 @@
-> **Latest public prerelease / آخرین پیش‌انتشار: [v3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)** · [Website / وب‌سایت](https://shotloop-studio.paddedglint128.chatgpt.site) · [Skill ZIP](https://github.com/reallabsprojects/shotloop/releases/download/v3.0.1/Shotloop-3.0.1-Skill.zip)
+> **Current code and license revision: v3.0.2** · [Release history](https://github.com/reallabsprojects/shotloop/releases) · [Website](https://shotloop-studio.paddedglint128.chatgpt.site) · [Previous v3.0.1 package](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1)
 
 ![Shotloop by Real Labs. A pause is a clue.](brand/social-preview.png)
 
@@ -61,4 +61,4 @@ For a compatible host, copy the complete [design-social-content](skills/design-s
 
 [Identity and lettering](brand/README.md) · [Brand motion](brand/applications/Shotloop-Intro.mp4) · [Design tokens](brand/tokens.json) · [Editable guide](brand/guide/) · [Release notes](CHANGELOG.md) · [Rights](NOTICE.md)
 
-A Real Labs project. No source or artwork license has been selected for this distribution.
+A Real Labs project by Amir Mirbagheri. Starting with v3.0.2, original software code and documentation are available under the [MIT License](LICENSE). Logos, visual identity, artwork, media, fonts, third-party materials and standalone example data are excluded; see [Rights and credits](NOTICE.md). Earlier release packages retain their original terms.

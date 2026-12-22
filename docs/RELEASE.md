@@ -10,6 +10,10 @@
 
 </div>
 
+## Current licensing revision
+
+Version 3.0.2 adds the scoped MIT license for original software and documentation. Include both LICENSE and NOTICE.md in the standalone skill ZIP. Keep the existing v3.0.1 archive and tag unchanged. The original bundle instructions below refer to that historical package.
+
 ## Project metadata
 
 | Setting | Suggested value |

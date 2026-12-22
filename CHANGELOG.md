@@ -1,5 +1,12 @@
 # Changes
 
+## 3.0.2 — 2026-12-22
+
+- Licensed original source code and software documentation under MIT; explicitly excluded brand and third-party material.
+- Included LICENSE and NOTICE in the standalone skill package.
+- Clarified English and Persian documentation and kept v3.0.1 tags and assets unchanged.
+- No runtime or data-schema changes.
+
 ## 3.0.1 · 2026-12-20
 
 - Introduced the Shotloop identity, including original Latin and Persian lettering, a new icon, an illustrated brand guide and a silent four-second animation.
