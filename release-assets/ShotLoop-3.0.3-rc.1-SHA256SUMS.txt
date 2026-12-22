@@ -1,0 +1,2 @@
+934a4aab127b327b67e8512c439de8c46b18fa9b9eea3f0c8906357f69ac96bf  ShotLoop-3.0.3-rc.1-Skill.zip
+c9ae07a9d1cc704fc5764b5c67ba4551dcf0889105727c8c91198508989a1fa1  ShotLoop-3.0.3-rc.1-Source.zip
