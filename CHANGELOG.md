@@ -1,5 +1,11 @@
 # Changes
 
+## 3.0.3-rc.2 — source-only prerelease (2026-12-24)
+
+- Make the keyboard focus ring on the light demo backdrop darker for the two opening controls and sample report link.
+- Verify FA/EN keyboard order, switching, sample choice retention and reflow at desktop and small viewports.
+- No runtime, synthetic metrics, rights or existing release-link changes. The standalone skill download remains v3.0.3-rc.1.
+
 ## 3.0.3-rc.1 — prerelease (2026-12-22)
 
 - Reject malformed CSV rows and ambiguous JSON keys; explicit blank CSV metrics still work.

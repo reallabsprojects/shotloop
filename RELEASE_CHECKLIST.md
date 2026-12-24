@@ -47,3 +47,9 @@ Immutable raw download links in release notes; native release assets absent / ل
 - [ ] Verify public links and actual release state after publishing, then announce to approved channels; track genuine feedback, issues and traffic. / بررسی پس از انتشار و بازخورد واقعی.
 
 **Release sign-off / تأیید نهایی:** pending for the next release. A documentation audit is not a new binary release, stability claim or security certification.
+
+## 2026-12-24 source-only v3.0.3-rc.2 evidence
+
+- [x] Issue #1 scoped keyboard contrast and FA/EN reflow checks verified in isolated Windows headless Chrome 159.0.8154.113 (six cases); [report and limitations](docs/ACCESSIBILITY-QA.md). This is not a full accessibility certification.
+- [x] Offline Linux regression suite 24/24. Windows FFmpeg/ffprobe are not on PATH; Windows media testing remains open.
+- [ ] Verify the actual source-only prerelease page, assets and checksums after publication. Existing RC1 skill remains unchanged.
