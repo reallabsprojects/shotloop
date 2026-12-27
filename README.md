@@ -70,3 +70,6 @@ For a compatible host, copy the complete [design-social-content](skills/design-s
 A Real Labs project by Amir Mirbagheri. Starting with v3.0.2, original software code and documentation are available under the [MIT License](LICENSE). Logos, visual identity, artwork, media, fonts, third-party materials and standalone example data are excluded; see [Rights and credits](NOTICE.md). Earlier release packages retain their original terms.
 
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
+
+### Private scoped packaging review
+The private candidate keeps the existing MIT grant limited to original software and software documentation. The MIT text is canonical; the exact previous scope is preserved verbatim in [NOTICE.md](NOTICE.md) and in the standalone skill notice. Brand, artwork, fonts, media, third-party material and standalone example data are excluded; no trademark rights are granted. No public release or license change has been made. The current downloadable public skill remains RC1 and the public source release remains RC2 until separate release approval.

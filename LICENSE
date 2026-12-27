@@ -1,5 +1,3 @@
-License scope: This MIT license applies only to original ShotLoop source code and software documentation in this revision and subsequent revisions explicitly distributed under this license. This includes the original scripts, skill instruction and reference documents, agent configuration, tests, CI configuration, and root software documentation. It does not apply to the brand/ tree, skill assets/ directory, logos, marks, artwork, visual identity, media, fonts, third-party material, or standalone example data. No trademark rights are granted. See NOTICE.md.
-
 MIT License
 
 Copyright (c) 2026 Amir Mirbagheri / Real Labs
