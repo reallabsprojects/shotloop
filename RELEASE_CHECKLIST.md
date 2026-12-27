@@ -1,4 +1,11 @@
 # Release checklist · ShotLoop
+
+## Current main and release scope - 2026-12-27
+
+v3.0.3-rc.2 source-only prerelease; downloadable standalone skill remains v3.0.3-rc.1. Main documentation/CI commit [4b88cd7feaf81e332e41499b386bfc1169bba4ee](https://github.com/reallabsprojects/shotloop/commit/4b88cd7feaf81e332e41499b386bfc1169bba4ee); not a new release. 24 offline Linux tests passed locally on this exact commit. GitHub Check Shotloop run 52123196874 completed successfully for Python 3.10 and 3.12. [Check Shotloop](https://github.com/reallabsprojects/shotloop/actions/runs/52123196874).
+
+[95-control Real Labs release evidence register](docs/RELEASE_STANDARD_V2.md) and [support/recovery](docs/SUPPORT.md). Historical checklist below is preserved; references labelled current in older dated records refer to those historical snapshots. Keep unfinished P0 gates open.
+
 # چک‌لیست انتشار
 
 [Real Labs master checklist](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_CHECKLIST.md) · [Current public release](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1) · [Website](https://reallabsprojects.github.io/shotloop/)
