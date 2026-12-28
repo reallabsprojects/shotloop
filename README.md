@@ -73,3 +73,13 @@ A Real Labs project by Amir Mirbagheri. Starting with v3.0.2, original software 
 
 ### Private scoped packaging review
 The private candidate keeps the existing MIT grant limited to original software and software documentation. The MIT text is canonical; the exact previous scope is preserved verbatim in [NOTICE.md](NOTICE.md) and in the standalone skill notice. Brand, artwork, fonts, media, third-party material and standalone example data are excluded; no trademark rights are granted. No public release or license change has been made. The current downloadable public skill remains RC1 and the public source release remains RC2 until separate release approval.
+
+## Start exploring in about 60 seconds
+
+With Python 3.9+ prepared, run the documented local offline import and measure on synthetic fixtures in a new output folder. Downloadable skill remains RC1; source RC2.
+
+This is a short orientation, not an installation-time promise. Prepare documented prerequisites before running local examples. See the [release readiness checklist](RELEASE_CHECKLIST.md) for known limits and exact version evidence.
+
+[Roadmap and feedback priorities](ROADMAP.md) · [راهنمای فارسی](README.fa.md)
+
+**Feedback:** Report unclear guardrail or sanitized import format; no account tokens. [Issues](https://github.com/reallabsprojects/shotloop/issues). Use SECURITY for vulnerability reports; no private data.

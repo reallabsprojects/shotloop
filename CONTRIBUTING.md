@@ -29,3 +29,7 @@ Thanks for helping improve a bilingual, offline-first creative research tool. Go
 **حریم خصوصی و حقوق:** کلید API، توکن، آمار خصوصی، شناسهٔ واقعی یا فایل خروجی حساب را وارد مخزن یا Issue نکنید. مجوز MIT فقط در محدودهٔ نرم‌افزار و مستندات اصیل تعریف‌شده در LICENSE اعمال می‌شود؛ هویت بصری و دارایی‌های دیگر مشمول آن نیستند. نسخه‌ها و فایل‌های انتشار قدیمی را تغییر ندهید.
 
 </div>
+
+## Reproducible feedback
+
+Before opening a report, search existing issues and identify the exact release, operating system or host, expected behavior and actual result. Prefer a disposable example and synthetic or otherwise authorized data. Remove secrets, personal paths and identifying details. Preserve the project's license and notices; public availability alone does not grant rights to third-party materials or proprietary source. Check the [release-readiness checklist](RELEASE_CHECKLIST.md) and follow [security reporting instructions](SECURITY.md) for vulnerabilities.
